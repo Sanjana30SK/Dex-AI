@@ -1,0 +1,496 @@
+[
+  {
+    "id": "1782120017351",
+    "title": "Show a chart of Q2 sal...",
+    "createdAt": "2026-06-22T14:50:17.351599",
+    "messages": [
+      {
+        "sender": "bot",
+        "text": "Hello, I'm Dex AI, your advanced assistant. I can write code, analyze data, perform semantic searches, and automate workflows. How can I help you today?",
+        "timestamp": "2026-06-22T14:50:17.351599"
+      },
+      {
+        "sender": "user",
+        "text": "Show a chart of Q2 sales performance",
+        "timestamp": "2026-06-22T14:50:24.721930"
+      },
+      {
+        "sender": "bot",
+        "text": "Based on the monthly breakdown, here is the Sales performance visualization showing a strong upward trend in Q2: ",
+        "timestamp": "2026-06-22T14:50:26.815981"
+      },
+      {
+        "sender": "user",
+        "text": "dex",
+        "timestamp": "2026-06-22T14:50:42.660402"
+      },
+      {
+        "sender": "bot",
+        "text": "The DEX Company is an AI-driven technology company that provides intelligent software solutions, analytics, workflow automation, enterprise search, and software development services. ",
+        "timestamp": "2026-06-22T14:50:44.929289"
+      }
+    ]
+  },
+  {
+    "id": "1781863512061",
+    "title": "dex",
+    "createdAt": "2026-06-19T15:35:12.061567",
+    "messages": [
+      {
+        "sender": "bot",
+        "text": "Hello, I'm Dex AI, your advanced assistant. I can write code, analyze data, perform semantic searches, and automate workflows. How can I help you today?",
+        "timestamp": "2026-06-19T15:35:12.061567"
+      },
+      {
+        "sender": "user",
+        "text": "dex",
+        "timestamp": "2026-06-19T15:35:31.192027"
+      },
+      {
+        "sender": "bot",
+        "text": "The DEX Company is an AI-driven technology company that provides intelligent software solutions, analytics, workflow automation, enterprise search, and software development services. ",
+        "timestamp": "2026-06-19T15:35:33.920287"
+      }
+    ]
+  },
+  {
+    "id": "1781858889993",
+    "title": "Can you tell me about ...",
+    "createdAt": "2026-06-19T14:18:09.993783",
+    "messages": [
+      {
+        "sender": "bot",
+        "text": "Hello, I'm Dex AI, your advanced assistant. I can write code, analyze data, perform semantic searches, and automate workflows. How can I help you today?",
+        "timestamp": "2026-06-19T14:18:09.993783"
+      },
+      {
+        "sender": "user",
+        "text": "Can you tell me about the services of the next company?",
+        "timestamp": "2026-06-19T14:18:45.446666"
+      },
+      {
+        "sender": "bot",
+        "text": "The DEX Company provides AI solutions, enterprise analytics, cloud services, workflow automation, cybersecurity, software development, and technical consulting. ",
+        "timestamp": "2026-06-19T14:18:47.686264"
+      },
+      {
+        "sender": "user",
+        "text": "Hello, thank you. How do I conduct them?",
+        "timestamp": "2026-06-19T14:19:15.238529"
+      },
+      {
+        "sender": "bot",
+        "text": "The DEX Company follows industry-standard security practices including encryption, secure authentication, role-based access control, and continuous monitoring. ",
+        "timestamp": "2026-06-19T14:19:17.236036"
+      },
+      {
+        "sender": "user",
+        "text": "What is workflow automation?",
+        "timestamp": "2026-06-19T14:20:05.089343"
+      },
+      {
+        "sender": "bot",
+        "text": "Workflow automation allows users to automate repetitive business processes such as approvals, notifications, report generation, and system integrations. ",
+        "timestamp": "2026-06-19T14:20:07.093350"
+      },
+      {
+        "sender": "user",
+        "text": "Uploaded file API_Specification.pdf",
+        "timestamp": "2026-06-19T14:20:21.873870"
+      },
+      {
+        "sender": "bot",
+        "text": "Document indexing complete. I've processed 14 semantic nodes. You can now ask questions about the contents of this document. ",
+        "timestamp": "2026-06-19T14:20:23.966373"
+      }
+    ]
+  },
+  {
+    "id": "1781612711324",
+    "title": "dex",
+    "createdAt": "2026-06-16T17:55:11.324337",
+    "messages": [
+      {
+        "sender": "bot",
+        "text": "Hello, I'm Dex AI, your advanced assistant. I can write code, analyze data, perform semantic searches, and automate workflows. How can I help you today?",
+        "timestamp": "2026-06-16T17:55:11.324337"
+      },
+      {
+        "sender": "user",
+        "text": "dex",
+        "timestamp": "2026-06-16T17:55:53.936029"
+      },
+      {
+        "sender": "bot",
+        "text": "The DEX Company is an AI-driven technology company that provides intelligent software solutions, analytics, workflow automation, enterprise search, and software development services. ",
+        "timestamp": "2026-06-16T17:55:56.388120"
+      }
+    ]
+  },
+  {
+    "id": "1781611494098",
+    "title": "hey",
+    "createdAt": "2026-06-16T17:34:54.098015",
+    "messages": [
+      {
+        "sender": "bot",
+        "text": "Hello, I'm Dex AI, your advanced assistant. I can write code, analyze data, perform semantic searches, and automate workflows. How can I help you today?",
+        "timestamp": "2026-06-16T17:46:44.385343"
+      },
+      {
+        "sender": "user",
+        "text": "hey",
+        "timestamp": "2026-06-16T17:52:38.053293"
+      },
+      {
+        "sender": "bot",
+        "text": "I've analyzed your prompt. As your DEX Company AI assistant, I can run analytics, generate code widgets, search indexes, or automate system tasks. How would you like to proceed next? ",
+        "timestamp": "2026-06-16T17:52:40.697177"
+      }
+    ]
+  },
+  {
+    "id": "1781611368601",
+    "title": "dex",
+    "createdAt": "2026-06-16T17:32:48.601262",
+    "messages": [
+      {
+        "sender": "bot",
+        "text": "Hello, I'm Dex AI, your advanced assistant. I can write code, analyze data, perform semantic searches, and automate workflows. How can I help you today?",
+        "timestamp": "2026-06-16T17:32:48.601262"
+      },
+      {
+        "sender": "user",
+        "text": "dex",
+        "timestamp": "2026-06-16T17:33:04.027952"
+      },
+      {
+        "sender": "bot",
+        "text": "The DEX Company is an AI-driven technology company that provides intelligent software solutions, analytics, workflow automation, enterprise search, and software development services. ",
+        "timestamp": "2026-06-16T17:33:06.375860"
+      }
+    ]
+  },
+  {
+    "id": "1781610296954",
+    "title": "hey",
+    "createdAt": "2026-06-16T17:14:56.954206",
+    "messages": [
+      {
+        "sender": "bot",
+        "text": "Hello, I'm Dex AI, your advanced assistant. I can write code, analyze data, perform semantic searches, and automate workflows. How can I help you today?",
+        "timestamp": "2026-06-16T17:14:56.954206"
+      },
+      {
+        "sender": "user",
+        "text": "hey",
+        "timestamp": "2026-06-16T17:18:22.933585"
+      },
+      {
+        "sender": "bot",
+        "text": "I've analyzed your prompt. As your DEX Company AI assistant, I can run analytics, generate code widgets, search indexes, or automate system tasks. How would you like to proceed next? ",
+        "timestamp": "2026-06-16T17:18:25.528200"
+      }
+    ]
+  },
+  {
+    "id": "1781607408116",
+    "title": "dex",
+    "createdAt": "2026-06-16T16:26:48.116622",
+    "messages": [
+      {
+        "sender": "bot",
+        "text": "Hello, I'm Dex AI, your advanced assistant. I can write code, analyze data, perform semantic searches, and automate workflows. How can I help you today?",
+        "timestamp": "2026-06-16T16:26:48.116622"
+      },
+      {
+        "sender": "user",
+        "text": "dex",
+        "timestamp": "2026-06-16T16:28:15.710434"
+      },
+      {
+        "sender": "bot",
+        "text": "The DEX Company is an AI-driven technology company that provides intelligent software solutions, analytics, workflow automation, enterprise search, and software development services. ",
+        "timestamp": "2026-06-16T16:28:17.938135"
+      }
+    ]
+  },
+  {
+    "id": "1781607085717",
+    "title": "dex",
+    "createdAt": "2026-06-16T16:21:25.717060",
+    "messages": [
+      {
+        "sender": "bot",
+        "text": "Hello, I'm Dex AI, your advanced assistant. I can write code, analyze data, perform semantic searches, and automate workflows. How can I help you today?",
+        "timestamp": "2026-06-16T16:21:25.717060"
+      },
+      {
+        "sender": "user",
+        "text": "dex",
+        "timestamp": "2026-06-16T16:21:33.458482"
+      },
+      {
+        "sender": "bot",
+        "text": "The DEX Company is an AI-driven technology company that provides intelligent software solutions, analytics, workflow automation, enterprise search, and software development services. ",
+        "timestamp": "2026-06-16T16:21:35.682174"
+      },
+      {
+        "sender": "user",
+        "text": "[BLANK_AUDIO]",
+        "timestamp": "2026-06-16T16:22:08.018142"
+      },
+      {
+        "sender": "bot",
+        "text": "I've analyzed your prompt. As your DEX Company AI assistant, I can run analytics, generate code widgets, search indexes, or automate system tasks. How would you like to proceed next? ",
+        "timestamp": "2026-06-16T16:22:10.572030"
+      }
+    ]
+  },
+  {
+    "id": "1781606512071",
+    "title": "[BLANK_AUDIO]",
+    "createdAt": "2026-06-16T16:11:52.071855",
+    "messages": [
+      {
+        "sender": "bot",
+        "text": "Hello, I'm Dex AI, your advanced assistant. I can write code, analyze data, perform semantic searches, and automate workflows. How can I help you today?",
+        "timestamp": "2026-06-16T16:11:52.071855"
+      },
+      {
+        "sender": "user",
+        "text": "[BLANK_AUDIO]",
+        "timestamp": "2026-06-16T16:12:04.833451"
+      },
+      {
+        "sender": "bot",
+        "text": "I've analyzed your prompt. As your DEX Company AI assistant, I can run analytics, generate code widgets, search indexes, or automate system tasks. How would you like to proceed next? ",
+        "timestamp": "2026-06-16T16:12:07.448192"
+      }
+    ]
+  },
+  {
+    "id": "1781603420130",
+    "title": "[BLANK_AUDIO]",
+    "createdAt": "2026-06-16T15:20:20.130844",
+    "messages": [
+      {
+        "sender": "bot",
+        "text": "Hello, I'm Dex AI, your advanced assistant. I can write code, analyze data, perform semantic searches, and automate workflows. How can I help you today?",
+        "timestamp": "2026-06-16T15:20:20.130844"
+      },
+      {
+        "sender": "user",
+        "text": "[BLANK_AUDIO]",
+        "timestamp": "2026-06-16T15:21:16.946119"
+      },
+      {
+        "sender": "bot",
+        "text": "I've analyzed your prompt. As your DEX Company AI assistant, I can run analytics, generate code widgets, search indexes, or automate system tasks. How would you like to proceed next? ",
+        "timestamp": "2026-06-16T15:21:19.557523"
+      },
+      {
+        "sender": "user",
+        "text": "[inaudible] [inaudible]",
+        "timestamp": "2026-06-16T15:21:30.394064"
+      },
+      {
+        "sender": "bot",
+        "text": "I've analyzed your prompt. As your DEX Company AI assistant, I can run analytics, generate code widgets, search indexes, or automate system tasks. How would you like to proceed next? ",
+        "timestamp": "2026-06-16T15:21:32.961434"
+      }
+    ]
+  },
+  {
+    "id": "1781603327295",
+    "title": "Generate a glassmorphi...",
+    "createdAt": "2026-06-16T15:18:47.295964",
+    "messages": [
+      {
+        "sender": "bot",
+        "text": "Hello, I'm Dex AI, your advanced assistant. I can write code, analyze data, perform semantic searches, and automate workflows. How can I help you today?",
+        "timestamp": "2026-06-16T15:18:47.295964"
+      },
+      {
+        "sender": "user",
+        "text": "Generate a glassmorphic button widget in Flutter",
+        "timestamp": "2026-06-16T15:18:49.527384"
+      },
+      {
+        "sender": "bot",
+        "text": "Yes. Dex AI can generate Flutter widgets, Dart code, UI layouts, reusable components, and explain programming concepts. ",
+        "timestamp": "2026-06-16T15:18:51.538032"
+      }
+    ]
+  },
+  {
+    "id": "1781603179370",
+    "title": "dex",
+    "createdAt": "2026-06-16T15:16:19.370750",
+    "messages": [
+      {
+        "sender": "bot",
+        "text": "Hello, I'm Dex AI, your advanced assistant. I can write code, analyze data, perform semantic searches, and automate workflows. How can I help you today?",
+        "timestamp": "2026-06-16T15:16:19.370750"
+      },
+      {
+        "sender": "user",
+        "text": "dex",
+        "timestamp": "2026-06-16T15:16:27.528473"
+      },
+      {
+        "sender": "bot",
+        "text": "The DEX Company is an AI-driven technology company that provides intelligent software solutions, analytics, workflow automation, enterprise search, and software development services. ",
+        "timestamp": "2026-06-16T15:16:29.738811"
+      },
+      {
+        "sender": "user",
+        "text": "contact",
+        "timestamp": "2026-06-16T15:16:48.742072"
+      },
+      {
+        "sender": "bot",
+        "text": "Customers can contact DEX Support through the customer portal, email support, or the Help Center for technical assistance. ",
+        "timestamp": "2026-06-16T15:16:50.749194"
+      },
+      {
+        "sender": "user",
+        "text": "business automate process",
+        "timestamp": "2026-06-16T15:17:06.184033"
+      },
+      {
+        "sender": "bot",
+        "text": "Workflow automation allows users to automate repetitive business processes such as approvals, notifications, report generation, and system integrations. ",
+        "timestamp": "2026-06-16T15:17:08.186902"
+      },
+      {
+        "sender": "user",
+        "text": "tell me about omnath dubey",
+        "timestamp": "2026-06-16T15:17:51.098704"
+      },
+      {
+        "sender": "bot",
+        "text": "The DEX Company is an AI-driven technology company that provides intelligent software solutions, analytics, workflow automation, enterprise search, and software development services. ",
+        "timestamp": "2026-06-16T15:17:53.409366"
+      },
+      {
+        "sender": "user",
+        "text": "hello",
+        "timestamp": "2026-06-16T15:18:03.157084"
+      },
+      {
+        "sender": "bot",
+        "text": "I've analyzed your prompt. As your DEX Company AI assistant, I can run analytics, generate code widgets, search indexes, or automate system tasks. How would you like to proceed next? ",
+        "timestamp": "2026-06-16T15:18:05.794294"
+      },
+      {
+        "sender": "user",
+        "text": "punith",
+        "timestamp": "2026-06-16T15:18:10.738405"
+      },
+      {
+        "sender": "bot",
+        "text": "I've analyzed your prompt. As your DEX Company AI assistant, I can run analytics, generate code widgets, search indexes, or automate system tasks. How would you like to proceed next? ",
+        "timestamp": "2026-06-16T15:18:13.321211"
+      }
+    ]
+  },
+  {
+    "id": "1781603103964",
+    "title": "Tell me about the serv...",
+    "createdAt": "2026-06-16T15:15:03.964578",
+    "messages": [
+      {
+        "sender": "bot",
+        "text": "Hello, I'm Dex AI, your advanced assistant. I can write code, analyze data, perform semantic searches, and automate workflows. How can I help you today?",
+        "timestamp": "2026-06-16T15:15:03.964578"
+      },
+      {
+        "sender": "user",
+        "text": "Tell me about the services.",
+        "timestamp": "2026-06-16T15:15:25.349405"
+      },
+      {
+        "sender": "bot",
+        "text": "The DEX Company provides AI solutions, enterprise analytics, cloud services, workflow automation, cybersecurity, software development, and technical consulting. ",
+        "timestamp": "2026-06-16T15:15:27.428663"
+      },
+      {
+        "sender": "user",
+        "text": "contact",
+        "timestamp": "2026-06-16T15:15:50.226663"
+      },
+      {
+        "sender": "bot",
+        "text": "Customers can contact DEX Support through the customer portal, email support, or the Help Center for technical assistance. ",
+        "timestamp": "2026-06-16T15:15:52.237388"
+      }
+    ]
+  },
+  {
+    "id": "1781602833179",
+    "title": "Hey can you tell about...",
+    "createdAt": "2026-06-16T15:10:33.179123",
+    "messages": [
+      {
+        "sender": "bot",
+        "text": "Hello, I'm Dex AI, your advanced assistant. I can write code, analyze data, perform semantic searches, and automate workflows. How can I help you today?",
+        "timestamp": "2026-06-16T15:10:33.179123"
+      },
+      {
+        "sender": "user",
+        "text": "Hey can you tell about Flutter",
+        "timestamp": "2026-06-16T15:10:47.483804"
+      },
+      {
+        "sender": "bot",
+        "text": "Yes. Dex AI can generate Flutter widgets, Dart code, UI layouts, reusable components, and explain programming concepts. ",
+        "timestamp": "2026-06-16T15:10:49.447540"
+      },
+      {
+        "sender": "user",
+        "text": "contact",
+        "timestamp": "2026-06-16T15:11:11.273279"
+      },
+      {
+        "sender": "bot",
+        "text": "Customers can contact DEX Support through the customer portal, email support, or the Help Center for technical assistance. ",
+        "timestamp": "2026-06-16T15:11:13.268640"
+      }
+    ]
+  },
+  {
+    "id": "1781602368294",
+    "title": "Conversation 2",
+    "createdAt": "2026-06-16T15:02:48.294363",
+    "messages": [
+      {
+        "sender": "bot",
+        "text": "Hello, I'm Dex AI, your advanced assistant. I can write code, analyze data, perform semantic searches, and automate workflows. How can I help you today?",
+        "timestamp": "2026-06-16T15:02:48.294363"
+      }
+    ]
+  },
+  {
+    "id": "1781602188624",
+    "title": "what is dex",
+    "createdAt": "2026-06-16T14:59:48.624872",
+    "messages": [
+      {
+        "sender": "bot",
+        "text": "Hello, I'm Dex AI, your advanced assistant. I can write code, analyze data, perform semantic searches, and automate workflows. How can I help you today?",
+        "timestamp": "2026-06-16T15:02:11.622876"
+      },
+      {
+        "sender": "user",
+        "text": "contact",
+        "timestamp": "2026-06-16T15:02:55.962941"
+      },
+      {
+        "sender": "bot",
+        "text": "Customers can contact DEX Support through the customer portal, email support, or the Help Center for technical assistance. ",
+        "timestamp": "2026-06-16T15:02:57.968590"
+      }
+    ]
+  }
+]

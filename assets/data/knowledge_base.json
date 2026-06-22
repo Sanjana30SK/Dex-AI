@@ -1,0 +1,169 @@
+[
+    {
+        "id": 1,
+        "category": "Company",
+        "question": "What is The DEX Company?",
+        "answer": "The DEX Company is an AI-driven technology company that provides intelligent software solutions, analytics, workflow automation, enterprise search, and software development services.",
+        "keywords": [
+            "what is the dex company",
+            "about the company",
+            "about dex",
+            "organization"
+        ],
+        "tags": [
+            "company",
+            "introduction"
+        ]
+    },
+    {
+        "id": 2,
+        "category": "AI Assistant",
+        "question": "What is Dex AI Assistant?",
+        "answer": "Dex AI Assistant is the virtual AI assistant developed by The DEX Company to help users with coding, analytics, enterprise search, workflow automation, and technical support.",
+        "keywords": [
+            "dex ai assistant",
+            "what is dex ai",
+            "assistant",
+            "chatbot"
+        ],
+        "tags": [
+            "ai",
+            "assistant"
+        ]
+    },
+    {
+        "id": 3,
+        "category": "Services",
+        "question": "What services does The DEX Company provide?",
+        "answer": "The DEX Company provides AI solutions, enterprise analytics, cloud services, workflow automation, cybersecurity, software development, and technical consulting.",
+        "keywords": [
+            "services",
+            "offerings",
+            "solutions",
+            "what services",
+            "what do you provide",
+            "what do you offer"
+        ],
+        "tags": [
+            "services"
+        ]
+    },
+    {
+        "id": 4,
+        "category": "Analytics",
+        "question": "What is Dex Analytics?",
+        "answer": "Dex Analytics helps businesses visualize data, generate reports, monitor KPIs, perform SQL-based analysis, and gain business insights through interactive dashboards.",
+        "keywords": [
+            "analytics",
+            "dashboard",
+            "reports",
+            "business intelligence",
+            "kpi",
+            "sql analytics"
+        ],
+        "tags": [
+            "analytics"
+        ]
+    },
+    {
+        "id": 5,
+        "category": "Workflow Automation",
+        "question": "What is workflow automation?",
+        "answer": "Workflow automation allows users to automate repetitive business processes such as approvals, notifications, report generation, and system integrations.",
+        "keywords": [
+            "workflow automation",
+            "workflow",
+            "automation",
+            "business automation",
+            "process automation",
+            "flow"
+        ],
+        "tags": [
+            "automation"
+        ]
+    },
+    {
+        "id": 6,
+        "category": "Enterprise Search",
+        "question": "What is Enterprise Search?",
+        "answer": "Enterprise Search enables users to search across company documents, databases, and knowledge repositories using intelligent semantic search.",
+        "keywords": [
+            "enterprise search",
+            "semantic search",
+            "document search",
+            "knowledge search",
+            "search documents"
+        ],
+        "tags": [
+            "search"
+        ]
+    },
+    {
+        "id": 7,
+        "category": "Security",
+        "question": "How does The DEX Company protect customer data?",
+        "answer": "The DEX Company follows industry-standard security practices including encryption, secure authentication, role-based access control, and continuous monitoring.",
+        "keywords": [
+            "security",
+            "privacy",
+            "customer data",
+            "encryption",
+            "authentication",
+            "data protection"
+        ],
+        "tags": [
+            "security"
+        ]
+    },
+    {
+        "id": 8,
+        "category": "Support",
+        "question": "How can I contact DEX Support?",
+        "answer": "Customers can contact DEX Support through the customer portal, email support, or the Help Center for technical assistance.",
+        "keywords": [
+            "support",
+            "contact support",
+            "help center",
+            "technical support",
+            "customer support",
+            "contact"
+        ],
+        "tags": [
+            "support"
+        ]
+    },
+    {
+        "id": 9,
+        "category": "Developer",
+        "question": "Can Dex AI generate Flutter code?",
+        "answer": "Yes. Dex AI can generate Flutter widgets, Dart code, UI layouts, reusable components, and explain programming concepts.",
+        "keywords": [
+            "flutter",
+            "dart",
+            "generate code",
+            "developer",
+            "programming",
+            "coding"
+        ],
+        "tags": [
+            "developer"
+        ]
+    },
+    {
+        "id": 10,
+        "category": "FAQ",
+        "question": "What can I ask Dex AI?",
+        "answer": "You can ask Dex AI about The DEX Company, products, services, analytics, coding, enterprise search, workflow automation, technical support, and general business solutions.",
+        "keywords": [
+            "faq",
+            "help",
+            "what can i ask",
+            "questions",
+            "capabilities",
+            "features"
+        ],
+        "tags": [
+            "faq"
+        ]
+    }
+]
